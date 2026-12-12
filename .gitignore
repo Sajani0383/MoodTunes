@@ -6,6 +6,7 @@ nbproject/private/
 build/
 dist/
 out/
+bin/
 
 # IDE settings and caches
 *.log
